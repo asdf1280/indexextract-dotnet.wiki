@@ -2,6 +2,7 @@
 * [시작 페이지][home]
 * [버전 역사(Only korean)][history]
 * [허가되는 버전][OkVersion]
+
 # IndexExtract Wiki(English)
 * [Main page][homeeng]
 * [Acceptable version][OkVersion]
