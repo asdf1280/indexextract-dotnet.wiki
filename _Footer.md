@@ -1,4 +1,5 @@
-# If you want to share this program, please just share this link.
+# If you want to share this program, please share this link.
+#### Users are not able to share exe files. Please share link below. Thanks.
 ## IndexExtract
 ### Minecraft JSON Extractor
 ### Copyright ⓒ dhkim0800 all rights reserved
