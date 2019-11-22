@@ -3,4 +3,4 @@
 ## IndexExtract
 ### Minecraft JSON Extractor
 ### Copyright ⓒ dhkim0800 all rights reserved
-### This software's lang : English(Default), Korean(한국어)
+### Supported languages: English(Default), Korean
