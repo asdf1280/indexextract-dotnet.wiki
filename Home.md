@@ -1,2 +1,2 @@
-Welcome to Indexextract wiki. Indexextract is a software that lets user extract resources of Minecraft, a sandbox game made by Mojang(Microsoft).
+Welcome to Indexextract wiki. **Indexextract** is a software that lets user extract resources of Minecraft, a sandbox game made by Mojang(Microsoft).
 Please select a page at the right menu. Currently, only 'Supported versions' page is updated.
