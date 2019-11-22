@@ -1,11 +1,8 @@
-Sorry it is translator.
 
-One of the indexextract projects allows you to call the current index or legacy only in the current version of Minecraft.
-Consequently, you can import only one file, or file name, that is one of the following versions :
 # Acceptable version.
-First, start Minecraft version that you want to extract.
-
-If nonexistent, extraction targets are excluded and all files may not be extracted.
+To prevent some new version compatibility issues, Indexextract only provides index extraction for specific versions that are hard-coded.
+If you want to extract resources of new versions, there are a few ways to do it.
+First, Please create an issue so that i notice there's an update. Second, Please fork the project and try updating it yourself. If it works well, don't forget to make a pull request. (Thank you :D)
 ***
 
  * legacy.json - For old version(I think ~ 1.6)
@@ -21,3 +18,4 @@ If nonexistent, extraction targets are excluded and all files may not be extract
  * 1.13.1.json - 1.13.1 Version Index(1.13.1 release) (Version 19.01e0)
  * 1.14.json - 1.14 Version Index(1.14 release) (Version 19.01e0)
  * 1.14-af.json - 2019 April fools index(1.14 april) (Version 19.04e0)
+ * 1.15.json - 1.15 Version Index(19w~~a) (Version 19.11e0) Sorry for late update!
